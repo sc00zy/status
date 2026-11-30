@@ -4,12 +4,12 @@
     "url": "https://welldotcom.nl",
     "icon": "https://icons.duckduckgo.com/ip3/welldotcom.nl.ico",
     "slug": "welldotcom-website",
-    "status": "up",
-    "uptime": "97.11%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "93.22%",
-    "uptimeMonth": "98.05%",
-    "uptimeYear": "97.11%",
+    "status": "down",
+    "uptime": "97.10%",
+    "uptimeDay": "98.98%",
+    "uptimeWeek": "93.08%",
+    "uptimeMonth": "98.02%",
+    "uptimeYear": "97.10%",
     "time": 2038,
     "timeDay": 901,
     "timeWeek": 1593,
@@ -23,7 +23,8 @@
       "2026-11-10": 16,
       "2026-11-26": 322,
       "2026-11-25": 72,
-      "2026-11-27": 289
+      "2026-11-27": 289,
+      "2026-11-30": 15
     }
   },
   {
@@ -31,11 +32,11 @@
     "url": "https://d-wdcom1.host-ed.eu:8443",
     "icon": "https://icons.duckduckgo.com/ip3/d-wdcom1.host-ed.eu.ico",
     "slug": "server-d-wdcom-1",
-    "status": "up",
+    "status": "down",
     "uptime": "97.15%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "93.32%",
-    "uptimeMonth": "98.09%",
+    "uptimeDay": "99.32%",
+    "uptimeWeek": "93.22%",
+    "uptimeMonth": "98.06%",
     "uptimeYear": "97.15%",
     "time": 1726,
     "timeDay": 1285,
@@ -50,7 +51,8 @@
       "2026-11-10": 11,
       "2026-11-26": 317,
       "2026-11-25": 67,
-      "2026-11-27": 289
+      "2026-11-27": 289,
+      "2026-11-30": 10
     }
   },
   {
@@ -58,11 +60,11 @@
     "url": "https://d-wdcom2.host-ed.eu:8443",
     "icon": "https://icons.duckduckgo.com/ip3/d-wdcom2.host-ed.eu.ico",
     "slug": "server-d-wdcom-2",
-    "status": "up",
+    "status": "down",
     "uptime": "97.20%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "93.41%",
-    "uptimeMonth": "98.12%",
+    "uptimeDay": "99.66%",
+    "uptimeWeek": "93.36%",
+    "uptimeMonth": "98.11%",
     "uptimeYear": "97.20%",
     "time": 1700,
     "timeDay": 1368,
@@ -77,7 +79,8 @@
       "2026-11-10": 6,
       "2026-11-26": 312,
       "2026-11-25": 62,
-      "2026-11-27": 289
+      "2026-11-27": 289,
+      "2026-11-30": 5
     }
   },
   {
@@ -85,12 +88,12 @@
     "url": "https://d-wdcom3.host-ed.eu:8443",
     "icon": "https://icons.duckduckgo.com/ip3/d-wdcom3.host-ed.eu.ico",
     "slug": "server-d-wdcom-3",
-    "status": "up",
-    "uptime": "97.24%",
+    "status": "down",
+    "uptime": "97.25%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "93.51%",
     "uptimeMonth": "98.15%",
-    "uptimeYear": "97.24%",
+    "uptimeYear": "97.25%",
     "time": 1709,
     "timeDay": 1362,
     "timeWeek": 2003,
