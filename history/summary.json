@@ -11,9 +11,9 @@
     "uptimeMonth": "90.22%",
     "uptimeYear": "94.08%",
     "time": 1806,
-    "timeDay": 1087,
+    "timeDay": 758,
     "timeWeek": 1277,
-    "timeMonth": 1527,
+    "timeMonth": 1543,
     "timeYear": 1806,
     "dailyMinutesDown": {
       "2026-10-21": 298,
@@ -47,15 +47,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/d-wdcom1.host-ed.eu.ico",
     "slug": "server-d-wdcom-1",
     "status": "up",
-    "uptime": "94.17%",
-    "uptimeDay": "99.29%",
-    "uptimeWeek": "91.73%",
-    "uptimeMonth": "90.38%",
-    "uptimeYear": "94.17%",
+    "uptime": "94.19%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "91.83%",
+    "uptimeMonth": "90.40%",
+    "uptimeYear": "94.19%",
     "time": 1736,
-    "timeDay": 1318,
+    "timeDay": 1372,
     "timeWeek": 1660,
-    "timeMonth": 1736,
+    "timeMonth": 1748,
     "timeYear": 1736,
     "dailyMinutesDown": {
       "2026-10-21": 297,
@@ -79,8 +79,7 @@
       "2026-12-24": 215,
       "2026-12-25": 242,
       "2026-12-26": 229,
-      "2026-12-27": 137,
-      "2026-12-30": 10
+      "2026-12-27": 137
     }
   },
   {
@@ -89,15 +88,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/d-wdcom2.host-ed.eu.ico",
     "slug": "server-d-wdcom-2",
     "status": "up",
-    "uptime": "94.26%",
-    "uptimeDay": "99.62%",
-    "uptimeWeek": "91.97%",
-    "uptimeMonth": "90.53%",
-    "uptimeYear": "94.26%",
+    "uptime": "94.27%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "92.02%",
+    "uptimeMonth": "90.54%",
+    "uptimeYear": "94.27%",
     "time": 1710,
-    "timeDay": 1258,
+    "timeDay": 1272,
     "timeWeek": 1672,
-    "timeMonth": 1714,
+    "timeMonth": 1723,
     "timeYear": 1710,
     "dailyMinutesDown": {
       "2026-10-21": 297,
@@ -121,8 +120,7 @@
       "2026-12-24": 211,
       "2026-12-25": 237,
       "2026-12-26": 220,
-      "2026-12-27": 137,
-      "2026-12-30": 5
+      "2026-12-27": 137
     }
   },
   {
@@ -131,15 +129,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/d-wdcom3.host-ed.eu.ico",
     "slug": "server-d-wdcom-3",
     "status": "up",
-    "uptime": "94.35%",
-    "uptimeDay": "99.96%",
+    "uptime": "94.36%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "92.21%",
     "uptimeMonth": "90.68%",
-    "uptimeYear": "94.35%",
+    "uptimeYear": "94.36%",
     "time": 1755,
-    "timeDay": 1275,
+    "timeDay": 1289,
     "timeWeek": 1935,
-    "timeMonth": 1797,
+    "timeMonth": 1808,
     "timeYear": 1755,
     "dailyMinutesDown": {
       "2026-10-21": 297,
@@ -163,8 +161,7 @@
       "2026-12-24": 206,
       "2026-12-25": 232,
       "2026-12-26": 212,
-      "2026-12-27": 135,
-      "2026-12-30": 1
+      "2026-12-27": 135
     }
   }
 ]
